@@ -1,0 +1,17 @@
+# Core dependencies
+numpy>=1.21.0
+scipy>=1.7.0
+matplotlib>=3.4.0
+pandas>=1.3.0
+
+# Machine Learning & RL
+torch>=1.10.0
+stable-baselines3>=1.6.0
+gymnasium>=0.27.0
+
+# CARLA specifics
+# carla>=0.9.5  # Install dari folder CARLA_0.9.15/PythonAPI jika diperlukan
+
+# Utils
+tqdm>=4.62.0
+pyyaml>=5.4.0
